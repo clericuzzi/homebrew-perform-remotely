@@ -1,29 +1,27 @@
 class PerformRemotely < Formula
-  desc "Background worker for perform-remotely, run on your own machine"
+  desc "Reads your work tools on your own machine, for perform-remotely"
   homepage "https://github.com/clericuzzi/homebrew-perform-remotely"
-  version "0.7.1"
+  version "1.0.0"
 
   on_macos do
-    depends_on "terminal-notifier"
-
     on_arm do
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.7.1/perform-remotely_0.7.1_darwin_arm64.tar.gz"
-      sha256 "8c6b833daecb9d7e424497a4e8f4251e4576aefa894b8f6c6ee572c5739f7f13"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.0.0/perform-remotely_1.0.0_darwin_arm64.tar.gz"
+      sha256 "3b34daf38049d96782ac5aa3331f7a84384d21f518d427990a1f96628e8568ad"
     end
     on_intel do
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.7.1/perform-remotely_0.7.1_darwin_amd64.tar.gz"
-      sha256 "1f977dfb3b9d4a882f894e0b6a9375e0734defd1cd7d8cf5764fe54897cb281b"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.0.0/perform-remotely_1.0.0_darwin_amd64.tar.gz"
+      sha256 "ccdd725966bb990dab7337691b6e41f3e287ab1ccf992d1f93e2530fe442636c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.7.1/perform-remotely_0.7.1_linux_arm64.tar.gz"
-      sha256 "38ddda00076f965ab93add7b79df4faa0b291bfa0c294e557ee96065e6f46e36"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.0.0/perform-remotely_1.0.0_linux_arm64.tar.gz"
+      sha256 "7080872350017766cb4ddb6293a3255a597a19fd942ef03c3af1b8de67043f72"
     end
     on_intel do
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.7.1/perform-remotely_0.7.1_linux_amd64.tar.gz"
-      sha256 "6c8feee5484b92022b66270eba6288af604572aa7f300360ee83658d04695e41"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.0.0/perform-remotely_1.0.0_linux_amd64.tar.gz"
+      sha256 "fbc8f2cc069d6a5649cb9267ddf47e718c7695ba710b7249347f177b9cca20d5"
     end
   end
 
@@ -33,21 +31,14 @@ class PerformRemotely < Formula
 
   def caveats
     <<~EOS
-      perform-remotely runs in the background once you sign in:
+      Connect your Jira, link this computer, and keep it sending:
+        perform-remotely connect jira
         perform-remotely login
-      It starts at every login, restarts if it fails, and restarts into a new
-      version after brew upgrade. perform-remotely status says whether it runs,
-      and perform-remotely logs -f shows what it does. To turn it off until
-      perform-remotely start:
-        perform-remotely stop
-      Before brew uninstall, remove the background service, this worker on
-      the platform and all its data on this machine (perform-remotely help
-      lists every location):
-        perform-remotely cleanup
+        perform-remotely run
     EOS
   end
 
   test do
-    system "#{bin}/perform-remotely", "help"
+    system "#{bin}/perform-remotely", "version"
   end
 end

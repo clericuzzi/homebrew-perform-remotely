@@ -5,20 +5,20 @@
 class PerformRemotely < Formula
   desc "The perform-remotely worker, which runs on your own machines"
   homepage "https://github.com/clericuzzi/homebrew-perform-remotely"
-  version "1.8.0"
+  version "0.0.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.8.0/perform-remotely_1.8.0_darwin_amd64.tar.gz"
-      sha256 "bac2193be3741ff1beb595263f5509d5100593124944478b4e211a6c2e741864"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.1/perform-remotely_0.0.1_darwin_amd64.tar.gz"
+      sha256 "720dc388d0707c6a67f492dcdc08a40643d2abc296c690e9b5936d22983b54ab"
 
       define_method(:install) do
         bin.install "perform-remotely"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.8.0/perform-remotely_1.8.0_darwin_arm64.tar.gz"
-      sha256 "e6d5d716f028bcf5b91f0cab6f5cf4834a3108b4f40ef5e3ae063134680cc116"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.1/perform-remotely_0.0.1_darwin_arm64.tar.gz"
+      sha256 "006b042ad6aed9e2b40a53c1b7ef22d2aebab44513c4502d7149ac25da0a23ee"
 
       define_method(:install) do
         bin.install "perform-remotely"
@@ -28,15 +28,15 @@ class PerformRemotely < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.8.0/perform-remotely_1.8.0_linux_amd64.tar.gz"
-      sha256 "dc48287fd656d015041307a8a07adebae5cd01e97c5b2c1903a82315409dd2f2"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.1/perform-remotely_0.0.1_linux_amd64.tar.gz"
+      sha256 "0f53e0cf27c522bce4f73d27eab24f55ee59c35bae0f4cc3c0c152a54bdf298c"
       define_method(:install) do
         bin.install "perform-remotely"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v1.8.0/perform-remotely_1.8.0_linux_arm64.tar.gz"
-      sha256 "8594b2f64c3c8eef3bbbe6ade6eb894d9674662ed24b097099149a11b6deb4e1"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.1/perform-remotely_0.0.1_linux_arm64.tar.gz"
+      sha256 "92d84fa2e96666253cd07c8510a17803fe1444c915ef5c5afa913cb03a6d3194"
       define_method(:install) do
         bin.install "perform-remotely"
       end
@@ -45,15 +45,16 @@ class PerformRemotely < Formula
 
   def caveats
     <<~EOS
-      Sign in to your tools, then link this computer. From then on it reads in the background:
-        brew install gh && gh auth login
-        perform-remotely connect jira   (only if you use Jira)
+      Link this computer, then say which sign-in each of your accounts is. From then on it reads in the background:
         perform-remotely login
+        perform-remotely config
 
-      Already linked? Only this: perform-remotely start
+      Had a version 1.x here? Uninstall it first, with that version still installed:
+        perform-remotely logout && brew uninstall --force perform-remotely
+
       Before uninstalling it, so no access is left behind:
         perform-remotely logout
-        perform-remotely disconnect jira
+      Your tokens stay in ~/.prconfig until you delete that file.
     EOS
   end
 

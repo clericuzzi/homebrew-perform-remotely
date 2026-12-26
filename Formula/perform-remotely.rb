@@ -5,20 +5,20 @@
 class PerformRemotely < Formula
   desc "The perform-remotely worker, which runs on your own machines"
   homepage "https://github.com/clericuzzi/homebrew-perform-remotely"
-  version "0.0.2"
+  version "0.0.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.2/perform-remotely_0.0.2_darwin_amd64.tar.gz"
-      sha256 "ba7a6c72729e1913fe233182a818a5fa49e9047323ea3a58c0d79e277759ae01"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.3/perform-remotely_0.0.3_darwin_amd64.tar.gz"
+      sha256 "6134ecd28a03011297a6d167a3a9bde02000fb5d23c80117c94efea1420c8876"
 
       define_method(:install) do
         bin.install "perform-remotely"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.2/perform-remotely_0.0.2_darwin_arm64.tar.gz"
-      sha256 "79afb14c3833d72fe9669094c067ce491590f1a6a986c9f37af9d07d3c40bbbf"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.3/perform-remotely_0.0.3_darwin_arm64.tar.gz"
+      sha256 "61b6e4e06be37f0c97d0ce51b5af801b7f293cc362eecfd68a13ed28b2efa0cb"
 
       define_method(:install) do
         bin.install "perform-remotely"
@@ -28,15 +28,15 @@ class PerformRemotely < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.2/perform-remotely_0.0.2_linux_amd64.tar.gz"
-      sha256 "6e2411d18d557866aaeb51dd6b2554cf27aec4447ac38ce814540aa4312462cd"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.3/perform-remotely_0.0.3_linux_amd64.tar.gz"
+      sha256 "f837c1b18f7f43ad8301eedbe83bf0973e956121de81691f4437f78e1c609c37"
       define_method(:install) do
         bin.install "perform-remotely"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.2/perform-remotely_0.0.2_linux_arm64.tar.gz"
-      sha256 "883f297282e5ee5a0ce53c35020ec7be9798aa63ba2b05d59e90b20c08fab808"
+      url "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.3/perform-remotely_0.0.3_linux_arm64.tar.gz"
+      sha256 "df7da402fcddbee9599f17cd6645985e618bc3cf50e7c95319c7a412c0faa66b"
       define_method(:install) do
         bin.install "perform-remotely"
       end

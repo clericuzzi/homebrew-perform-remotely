@@ -1,0 +1,29 @@
+{
+    "version": "0.0.6",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.6/perform-remotely_0.0.6_windows_amd64.zip",
+            "bin": [
+                "perform-remotely.exe"
+            ],
+            "hash": "c41d68eb95a37cf9b098e777a76d30b14f90d4d535811719fc8bbac68dca7147"
+        },
+        "arm64": {
+            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.6/perform-remotely_0.0.6_windows_arm64.zip",
+            "bin": [
+                "perform-remotely.exe"
+            ],
+            "hash": "5f7e517b10899fe5d9acfd4f337e58d1ca26738ed934489816c45eeaaeef6579"
+        }
+    },
+    "homepage": "https://github.com/clericuzzi/homebrew-perform-remotely",
+    "license": "Proprietary",
+    "description": "The perform-remotely worker, which runs on your own machines",
+    "post_install": [
+        "Write-Host 'Link this computer, then say which sign-in each of your accounts is. From then on it reads in the background:'",
+        "Write-Host '  perform-remotely login'",
+        "Write-Host '  perform-remotely config'",
+        "Write-Host 'Before uninstalling it, so that nothing goes on running and no access is left behind:'",
+        "Write-Host '  perform-remotely logout'"
+    ]
+}

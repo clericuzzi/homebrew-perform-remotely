@@ -1,19 +1,19 @@
 {
-    "version": "0.0.7",
+    "version": "0.0.8",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.7/perform-remotely_0.0.7_windows_amd64.zip",
+            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.8/perform-remotely_0.0.8_windows_amd64.zip",
             "bin": [
                 "perform-remotely.exe"
             ],
-            "hash": "1fcc89638e036408e459e90626bb3a4ea3adb09b2d0277c9c415a0b9ed70f93a"
+            "hash": "25978b0dde58b8bce5225eabe52c5bfbcc7ab11688d72e7ea24c98cc8e939850"
         },
         "arm64": {
-            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.7/perform-remotely_0.0.7_windows_arm64.zip",
+            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.8/perform-remotely_0.0.8_windows_arm64.zip",
             "bin": [
                 "perform-remotely.exe"
             ],
-            "hash": "56e740342491b2782a0fedb279655fc1dd879b18ecefa0536e504e85a4ed3156"
+            "hash": "1483d808da746474b8969b2c7954a51e69edc77b3a0eb7b1ee31338e28594604"
         }
     },
     "homepage": "https://github.com/clericuzzi/homebrew-perform-remotely",

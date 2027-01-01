@@ -1,19 +1,19 @@
 {
-    "version": "0.0.9",
+    "version": "0.1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.9/perform-remotely_0.0.9_windows_amd64.zip",
+            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.1.0/perform-remotely_0.1.0_windows_amd64.zip",
             "bin": [
                 "perform-remotely.exe"
             ],
-            "hash": "b5596149e7eb16987dad0f1499c25218859796d3c3df45e9fba9735d374ed399"
+            "hash": "e09c7876a69f88fc92388db5d8db856f4a7176ec46cb349d4c3b6954959d83fc"
         },
         "arm64": {
-            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.0.9/perform-remotely_0.0.9_windows_arm64.zip",
+            "url": "https://github.com/clericuzzi/homebrew-perform-remotely/releases/download/v0.1.0/perform-remotely_0.1.0_windows_arm64.zip",
             "bin": [
                 "perform-remotely.exe"
             ],
-            "hash": "749aad67da1a06ed792fc39d2489d3c145fd86c1d422cd6b5d86d4c9c4232666"
+            "hash": "2747967d8dcb1c07c899f3d7f83dfa542c3c9ab77b00940469c2ba7634c4f94f"
         }
     },
     "homepage": "https://github.com/clericuzzi/homebrew-perform-remotely",
@@ -24,6 +24,7 @@
         "Write-Host '  perform-remotely login'",
         "Write-Host '  perform-remotely config'",
         "Write-Host 'Before uninstalling it, so that nothing goes on running and no access is left behind:'",
-        "Write-Host '  perform-remotely logout'"
+        "Write-Host '  perform-remotely logout'",
+        "Write-Host 'It asks whether to delete your tokens too, from the secret store of this computer and from ~/.prconfig. The rest of that file stays until you delete it.'"
     ]
 }
